@@ -2,6 +2,8 @@ const express = require("express");
 const app = express();
 
 const { connectDB } = require("./config/database.js");
+const customerModel = require("./models/customer.js");
+
 app.use(express.json()); // middleware converts JSON data into Javascript object
 
 connectDB()
